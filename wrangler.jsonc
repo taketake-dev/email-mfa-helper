@@ -1,0 +1,20 @@
+{
+  "name": "taketake-email-mfa-helper",
+  "account_id": "f96e0c4e358edca31cf8bcdf6faab019",
+  "compatibility_date": "2026-12-19",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "taketake-dev.com/email-mfa-helper/*",
+      "zone_name": "taketake-dev.com"
+    }
+  ],
+  "main": "cloudflare-worker.mjs",
+  "assets": {
+    "directory": "site",
+    "base_path": "/email-mfa-helper",
+    "html_handling": "none",
+    "binding": "ASSETS"
+  }
+}
