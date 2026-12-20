@@ -1,14 +1,21 @@
 # Chrome Web Store 公開準備
 
-最終更新: 2026-07-23
+最終更新日: 2026-12-20
 
-この文書は、Email MFA Helper を Chrome Web Store で公開するための準備、審査上の注意点、公開手順をまとめる。現在の初期公開方針は、ストア検索に表示しない **Unlisted（限定公開）** とする。
+Email MFA Helper v1.0.3は、[Chrome Web Store](https://chromewebstore.google.com/detail/email-mfa-helper/chcafgpjabnfbcmcpjldlkkoddokiocm)で **Unlisted（限定公開）** として配布中です。公開サイトはCloudflare Pagesの `taketake-dev-apps` アカウントにあります。
+
+- [案内ページ](https://email-mfa-helper-app.pages.dev/)
+- [プライバシーポリシー](https://email-mfa-helper-app.pages.dev/privacy)
+
+公開サイトを更新するときは、`site/` をCloudflare Pagesの `email-mfa-helper-app` プロジェクトに直接アップロードします。
 
 ## 審査履歴
 
 - 2026-07-21: v1.0.0をUnlistedとして提出した。
 - 2026-07-21: 不要な`tabs`権限（違反参照ID: Purple Potassium）を理由に拒否された。
 - 2026-07-23: `tabs`に加えて、10秒待機に不要な`alarms`と重複した`host_permissions`を削除し、v1.0.1の再提出準備を進めた。
+- v1.0.1は同じストア項目で公開された。
+- v1.0.2の審査申請を取り下げ、新しい案内とポリシーのURLを設定したv1.0.3を同じストア項目に提出した。審査通過後、v1.0.3を公開した。
 
 ## 公開範囲の方針
 
@@ -16,7 +23,7 @@
 - **Unlisted（限定公開）**: 検索結果には表示されないが、ストアURLを知る人はインストールできる。友人への配布と大学用Xアカウントからの案内に使う。
 - **Public（公開）**: 検索結果を含め、誰でも発見・インストールできる。大学・Moodle・Microsoftの権利や運用ルールに問題がないことを確認してから切り替える。
 
-3つの公開範囲は、同じChrome Web Storeポリシー要件と審査プロセスの対象である。Privateから段階的に公開しても、審査を軽くする効果はない。初回申請はUnlistedとし、必要があれば後からPublicへ切り替える。
+3つの公開範囲は、同じChrome Web Storeポリシー要件と審査プロセスの対象である。Privateから段階的に公開しても、審査を軽くする効果はない。必要があれば、現在のUnlistedからPublicへの切り替えを検討する。
 
 ## 審査期間と通過率
 
@@ -27,13 +34,13 @@
 
 ## 現在の実装の評価
 
-通過を目指せる材料:
+審査時に説明した点
 
 - 目的は「Moodleの二段階認証に必要な、Outlook Web上の認証コード入力の補助」に限定されている。
 - 対象ホストは `lms.rd.dendai.ac.jp`、`outlook.office.com`、`outlook.cloud.microsoft` に限定されている。
 - 外部サーバーへの送信、メール本文・認証コードの永続保存、パスワード入力・送信ボタンの自動操作を行わない。
 
-注意が必要な点:
+更新時に確認する点
 
 - Outlook Webの受信トレイから認証メールの情報と6桁コードを一時的に読むため、個人通信および認証情報を扱う。端末内だけの処理でも、ユーザーデータの開示対象である。
 - 利用者が処理開始前に内容を理解し、明示同意する画面が必要である。
@@ -59,7 +66,7 @@
 
 ### プライバシーと表記
 
-- [x] 公開URL用のプライバシーポリシーを`site/privacy.html`に用意する。GitHub Pagesの有効化後に公開される。
+- [x] `site/privacy.html` をCloudflare Pagesへ公開し、ストアと配布版v1.0.3の設定画面にあるリンクから[プライバシーポリシー](https://email-mfa-helper-app.pages.dev/privacy)を開けることを確認した。
 - [x] プライバシーポリシーに、扱う情報、利用目的、外部送信・第三者提供の有無、保存期間、問い合わせ先を記載する。
 - [x] Chrome Web Store User Data Policy（Limited Use要件を含む）に従う旨を記載する。
 - [x] Chrome Web StoreのPrivacy practices欄に入力する回答案を用意する。
@@ -79,10 +86,9 @@
 - [x] Chrome Web Store開発者登録を行い、開発者契約・ポリシーに同意し、登録料を支払う（本人操作）。
 - [x] 開発者アカウントで2段階認証を有効にする。
 - [x] `manifest.json` の名前、バージョン、説明、権限を確認する。
-- [x] v1.0.1のリリース用ZIPには拡張機能のファイルだけを含め、認証コード、メール内容、ローカル設定、秘密情報を含めないことを確認した。
-- [x] GitHubリポジトリをPublic化し、GitHub Pagesの公開元をGitHub Actionsに設定する（本人操作）。
-- [x] v1.0.0をUnlistedとして提出した（本人操作、`tabs`権限を理由に拒否）。
-- [ ] v1.0.1を同じアイテムへアップロードし、Privacy practicesと説明を更新して再提出する（本人操作）。
+- [x] v1.0.3のリリース用ZIPに拡張機能のファイルだけが含まれることを確認した。
+- [x] ストアのホームページとプライバシーポリシーの登録先をCloudflare Pagesの新URLに更新した。
+- [x] v1.0.3を同じストア項目でUnlistedとして公開した。
 
 ## 参考: 公式ドキュメント
 

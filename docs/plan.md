@@ -30,7 +30,7 @@
 - 完了: 初回同意前はOutlook Webを開かず、同意後だけ自動取得を開始する。
 - 完了: 同意状態を端末内に保存し、拡張機能の設定画面から取り消せるようにする。
 - 完了: 汎用の封筒と南京錠のアイコンを16/32/48/128pxで追加する。
-- 完了: GitHub Pages向けの概要・プライバシーポリシー・GitHub Issuesへの導線を`site/`に作成する。
+- 完了: 公開用の概要、プライバシーポリシー、GitHub Issuesへの導線を`site/`に作成した。
 - 完了: ストア説明文とPrivacy practices回答案を`docs/store-listing.md`に作成する。
 - 完了: 作業ツリーと到達可能なGit履歴を走査し、認証コード形式、認証リンク、資格情報形式に該当するファイルがないことを確認する。
 
@@ -41,7 +41,7 @@
 - 完了: 個人情報と認証コードをマスクしたChrome Web Store用スクリーンショットを3枚作成した。
 - 完了: 小さなプロモーション画像（440x280px）を作成した。
 - 完了: 提出用ZIPを作成し、内容・秘密情報・個人情報を最終確認した。
-- 完了: 本体リポジトリをPublic化し、GitHub Pagesで公開サイトとプライバシーポリシーを公開した。
+- 完了: 本体リポジトリをPublic化し、当時の配信先で案内とプライバシーポリシーを公開した。
 - 完了: Chrome Web Store開発者登録、Privacy practices入力、Unlistedでのv1.0.0提出を行った。
 
 ## フェーズ6: v1.0.1再審査対応
@@ -51,5 +51,10 @@
 - 完了: 同意撤回時の即時監視停止、Moodle入力失敗時のOutlookタブ保持、データ処理順序を修正した。
 - 完了: 同意文、公開サイト、プライバシーポリシー、ストア説明を最新のデータ処理とLimited Use要件へ合わせた。
 - 完了: v1.0.1のZIPを再生成し、内容、ソース一致、秘密情報、個人情報を監査した。
-- 次: v1.0.1をChromeで再読み込みし、実機確認後にコミット・プッシュする。
-- 次: Chrome Web Storeの同じアイテムへv1.0.1をアップロードして再提出する（本人操作）。
+- 完了: v1.0.1をChrome Web Storeの同じ項目で公開した。
+
+## フェーズ7: Cloudflare Pagesへの移行とv1.0.3の公開
+
+- 完了: Cloudflare Pagesに[案内ページ](https://email-mfa-helper-app.pages.dev/)と[プライバシーポリシー](https://email-mfa-helper-app.pages.dev/privacy)を公開した。
+- 完了: ストアの登録URLと拡張機能の設定画面にあるポリシーリンクを新URLに更新した。v1.0.2の申請を取り下げ、[同じストア項目](https://chromewebstore.google.com/detail/email-mfa-helper/chcafgpjabnfbcmcpjldlkkoddokiocm)でv1.0.3をUnlistedとして公開した。
+- 完了: ストア掲載と配布版v1.0.3の設定画面から新しいポリシーを開けることを確認し、旧公開を終了した。
