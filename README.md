@@ -49,4 +49,4 @@ npm test
 6. [検証状況と次の作業](./docs/plan.md)
 7. [Chrome Web Store公開準備](./docs/chrome-web-store.md)
 8. [Chrome Web Store掲載文案](./docs/store-listing.md)
-9. [公開サイト](https://taketake-dev.github.io/email-mfa-helper/)
+9. [公開サイト](https://email-mfa-helper-app.pages.dev/)

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Email MFA Helper",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "RD講義資料ページのメール認証コード入力を補助します。",
   "icons": {
     "16": "assets/icons/icon-16.png",
